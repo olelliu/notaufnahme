@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-13T20:45:38.018409608Z",
+  "updated": "2026-12-13T21:00:38.017342663Z",
   "players": [
     {
       "uuid": "31bbe822-efc3-46cb-9552-fb462abcbf09",
       "name": "Pischinger",
-      "playTicks": 9040380,
+      "playTicks": 9058332,
       "deaths": 81,
-      "km": 429.628,
+      "km": 430.843,
       "mobKills": 5127,
       "diamonds": 323,
-      "blocksMined": 121128
+      "blocksMined": 122439
     },
     {
       "uuid": "24336e1b-3126-446d-b6d1-05e47d7a3dfe",
